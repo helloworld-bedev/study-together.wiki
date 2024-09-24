@@ -1,0 +1,15 @@
+- Getting Started <!-- 여기는 카테고리 이름 -->
+  - [Installation](installation) <!-- 카테고리 안의 페이지 -->
+  - [Configuration](configuration)
+- Guides <!-- 다른 카테고리 -->
+  - [User Guide](user-guide)
+  - [Developer Guide](developer-guide)
+- Weekly Retrospect
+- Daily Scrum
+  - [2024-09-24](2024-09-24_데일리스크럼)
+  - [2024-09-25](2024-09-25_데일리스크럼)
+- To Share
+  - [GitHub Wiki 사용법](Github_Wiki_사용법)
+  - [Github Projects 사용법](Github에서_Projects_사용하는법)
+  - [회고 작성법](회고를_어떻게_작성하면_좋을까?)
+  - [스크럼 작성법](스크럼을_어떻게_하면_효과적으로_할_수_있을까?)
