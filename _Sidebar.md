@@ -8,6 +8,7 @@
 - Daily Scrum
   - [2024-09-24](2024-09-24_데일리스크럼)
   - [2024-09-25](2024-09-25_데일리스크럼)
+  - [2024-09-26](2024-09-26_데일리스크럼)
 - To Share
   - [GitHub Wiki 사용법](Github_Wiki_사용법)
   - [Github Projects 사용법](Github에서_Projects_사용하는법)
