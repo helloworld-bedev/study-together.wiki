@@ -1,14 +1,14 @@
-- Getting Started <!-- 여기는 카테고리 이름 -->
-  - [Installation](installation) <!-- 카테고리 안의 페이지 -->
-  - [Configuration](configuration)
-- Guides <!-- 다른 카테고리 -->
-  - [User Guide](user-guide)
-  - [Developer Guide](developer-guide)
-- Weekly Retrospect
 - Daily Scrum
   - [2024-09-24](2024-09-24_데일리스크럼)
   - [2024-09-25](2024-09-25_데일리스크럼)
   - [2024-09-26](2024-09-26_데일리스크럼)
+  - [2024-09-30](2024-09-30_데일리스크럼)
+- Weekly Retrospect
+  - [1week](1주차_회고)
+  - [2week](2주차_회고)
+  - [3week](3주차_회고)
+  - [4week](4주차_회고)
+  - [5week](5주차_회고)
 - To Share
   - [GitHub Wiki 사용법](Github_Wiki_사용법)
   - [Github Projects 사용법](Github에서_Projects_사용하는법)
